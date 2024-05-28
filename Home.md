@@ -36,7 +36,7 @@ Comunicación entre hilos: Tanto Java como Python utilizan estructuras de datos 
 
 Manejo de problemas concurrentes en Python:
 
-Data race condition: Python utiliza el GIL para evitar condiciones de carrera en la ejecución de código Python. Sin embargo, aún pueden ocurrir en bibliotecas externas escritas en C/C++.
+#### **Data race condition:** Python utiliza el GIL para evitar condiciones de carrera en la ejecución de código Python. 
 
 #### **Deadlock:** Se puede evitar mediante un uso adecuado de bloqueos y semáforos, y evitando adquirir múltiples bloqueos en un orden inconsistente.
 
