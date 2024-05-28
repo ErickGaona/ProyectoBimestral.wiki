@@ -31,7 +31,9 @@ asyncio: Una biblioteca para programación asíncrona con un enfoque de ciclo de
 ### Comparación con Java Threads:
 
 Modelo de concurrencia: Java utiliza un modelo de concurrencia de hilos verdaderos, mientras que Python tiene el GIL que limita la ejecución paralela.
+
 Creación de hilos: En Java, se crean hilos extendiendo la clase Thread o implementando la interfaz Runnable. En Python, se crean hilos utilizando el módulo threading.
+
 Comunicación entre hilos: Tanto Java como Python utilizan estructuras de datos compartidas y mecanismos de sincronización como bloqueos, semáforos y colas para la comunicación entre hilos.
 
 Manejo de problemas concurrentes en Python:
