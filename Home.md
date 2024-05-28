@@ -44,5 +44,4 @@ Manejo de problemas concurrentes en Python:
 
 #### **Resource starvation:** Python permite establecer límites de tiempo en los bloqueos y semáforos para evitar el agotamiento de recursos.
 
-#### **Priority inversion:** Python no proporciona un control directo sobre las prioridades de los hilos, pero se puede mitigar mediante el uso adecuado de 
-bloqueos y semáforos.
+#### **Priority inversion:** Python no proporciona un control directo sobre las prioridades de los hilos, pero se puede mitigar mediante el uso adecuado de bloqueos y semáforos.
